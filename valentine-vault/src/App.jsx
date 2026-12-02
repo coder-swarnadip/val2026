@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import BackgroundLayout from "./layouts/BackgroundLayout";
 
 import Home from "./pages/Home";
+import Diary from "./pages/Diary";
 import RoseDayStart from "./pages/RoseDayStart";
 import RoseDayWish from "./pages/RoseDayWish";
 import ProposeIntro from "./pages/ProposeIntro";
@@ -41,6 +42,7 @@ function App() {
       <BackgroundLayout>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/diary" element={<Diary />} />
           <Route path="/rose" element={<RoseDayStart />} />
           <Route path="/rose-day/wish" element={<RoseDayWish />} />
 

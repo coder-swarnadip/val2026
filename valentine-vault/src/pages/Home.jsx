@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Lock, ChevronRight, Check, Star } from "lucide-react";
+import { Lock, ChevronRight, Check, Star, BookOpen } from "lucide-react";
 
 // --- Configuration ---
 const days = [
@@ -38,6 +38,22 @@ export default function Home() {
       
       {/* Decorative Background Elements */}
       <div className="absolute top-0 left-0 w-full h-64 bg-gradient-to-b from-white/60 to-transparent pointer-events-none" />
+
+      {/* Personal diary */}
+      <button
+        type="button"
+        onClick={() => navigate("/diary")}
+        className="relative z-10 flex w-full max-w-2xl items-center gap-4 rounded-2xl border border-slate-700 bg-slate-900 px-5 py-4 text-left text-white shadow-md transition hover:bg-slate-800 active:scale-[0.99]"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/10">
+          <BookOpen className="h-6 w-6" strokeWidth={1.7} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[10px] font-medium uppercase tracking-[0.2em] text-slate-300">Personal diary</span>
+          <span className="mt-1 block font-serif text-lg tracking-wide">Uncontrolled Thoughts</span>
+        </span>
+        <ChevronRight className="h-5 w-5 shrink-0 text-slate-300" />
+      </button>
       
       {/* Header */}
       <div className="relative z-10 text-center mb-8 space-y-2 mt-4">
